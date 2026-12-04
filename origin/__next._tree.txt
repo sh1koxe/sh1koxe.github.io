@@ -6,5 +6,6 @@
 :HL["/editorial.css?v=20261117a","style"]
 :HL["/exhibits.css?v=20261117a","style"]
 :HL["/polish.css?v=20261117a","style"]
+:HL["/taste-refresh.css?v=20261205a","style"]
 :HL["/brand-logo.jpg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"origin","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"IbnwbFf4PKa3Nwp7CaNJi"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"origin","param":null,"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"jKSJ82hb8xIxsrg1E5vse"}
