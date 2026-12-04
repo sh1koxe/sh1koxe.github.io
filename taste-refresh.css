@@ -66,3 +66,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #9a
 .experience-quicklinks a:hover{background:#e2eddb;transform:translateY(-2px)}
 .simulator{scroll-margin-top:24px}
 @media(prefers-reduced-motion:reduce){.experience-quicklinks a{transition:none}.experience-quicklinks a:hover{transform:none}}
+
+/* Original progress indicator for the character and workshop pages. */
+.reading-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:100;background:transparent;pointer-events:none}
+.reading-progress>div{width:100%;height:100%;background:#789d55;transform:scaleX(0);transform-origin:left center}
