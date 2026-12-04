@@ -43,8 +43,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #9a
 @media(prefers-reduced-motion:reduce){.ed-module,.ed-nav a::after,.ed-intro-copy a,.ed-index-end>a,.exhibit-index a{transition:none}}
 
 /* Reading feedback and chapter navigation. */
-.reading-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:100;background:transparent;pointer-events:none}
-.reading-progress>div{width:100%;height:100%;background:#789d55;transform:scaleX(0);transform-origin:left center}
 .exhibit-index a[aria-current=location]{background:#e2ecda;border-color:#648a55;color:#1b3e27}
 .chapter-compass{position:fixed;left:clamp(16px,2vw,28px);bottom:22px;z-index:55;max-width:min(350px,calc(100vw - 170px))}
 .chapter-compass-toggle{display:flex;align-items:center;gap:10px;max-width:100%;min-height:48px;padding:8px 14px;border:1px solid #b8cab2;border-radius:9px;background:#f8faf2;color:#24462e;box-shadow:0 8px 26px #1c352019;font:inherit;cursor:pointer}
